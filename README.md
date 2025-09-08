@@ -1,7 +1,3 @@
-# Women-Safety-Analytics-using-Person-Detection-and-Gender-Classification
-Of course\! Here is a comprehensive README file for your GitHub repository.
-
------
 
 # Women Safety Analytics using Person Detection and Gender Classification 🛡️
 
